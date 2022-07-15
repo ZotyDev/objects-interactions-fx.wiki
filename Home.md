@@ -1,4 +1,4 @@
-#### These are the currently supported tags:
+#### Currently supported tags
 - Melee
   -  club
   -  dagger
