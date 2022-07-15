@@ -1,1 +1,2 @@
-1. [Setup Throwable Items](https://github.com/ZotyDev/objects-interactions-fx/wiki/Throwable-Items)
+1. [Home](https://github.com/ZotyDev/objects-interactions-fx/wiki)
+2. [Setup Throwable Items](https://github.com/ZotyDev/objects-interactions-fx/wiki/Throwable-Items)
