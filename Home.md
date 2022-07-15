@@ -1,1 +1,33 @@
-Welcome to the objects-interactions-fx wiki!
+#### These are the currently supported tags:
+- Melee
+  -  club
+  -  dagger
+  -  falchion
+  -  glaive
+  -  greataxe
+  -  greatclub
+  -  greatsword
+  -  halberd
+  -  hammer
+  -  javelin
+  -  kunai
+  -  handaxe
+  -  mace
+  -  maul (has a powerful impact)
+  -  quarterstaff
+  -  rapier
+  -  scimitar
+  -  shortsword
+  -  spear
+  -  sword
+  -  warhammer
+  -  wrench
+- Ranged
+  - shortbow
+  - longbow
+  - handcrossbow
+  - lightcrossbow
+  - heavycrossbow
+- Light
+  - Torch
+  - Lamp
