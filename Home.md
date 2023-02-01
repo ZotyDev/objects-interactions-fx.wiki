@@ -1,5 +1,8 @@
-#### Currently supported tags
-- Melee
+# Automated Objects, Interactions and Effects Wiki
+
+Note that the tags are **case sensitive**
+
+- Melee Tags
   -  club
   -  dagger
   -  falchion
@@ -22,12 +25,12 @@
   -  sword
   -  warhammer
   -  wrench
-- Ranged
+- Ranged Tags
   - shortbow
   - longbow
   - handcrossbow
   - lightcrossbow
   - heavycrossbow
-- Light
-  - Torch
-  - Lamp
+- Light Tags
+  - torch
+  - lamp
