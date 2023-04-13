@@ -2,7 +2,7 @@ The actor inventor is still W.I.P.
 
 For now, the only feature is the currency generator, to use it you must:
 
-1. Install Tidy5e Sheet
+1. Install [Tidy5e Sheet](https://foundryvtt.com/packages/tidy5e-sheet)
 2. Make sure the currency generator is enabled at the module's settings
 3. Open a actor that you want to generate currency evertime the actor gets added to the table
 4. Insert the `generateCurrency` tag on the actor (just like normal items)
