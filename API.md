@@ -93,7 +93,7 @@ This hook fires after the data that will be used on the lighting gets prepared, 
 
 This hooks fires after the lighting light gets applied.
 
-### **After Lighting Light Sound**
+### **After Lighting Light Sound** _currently not implemented_
 `Hooks.on('oifPostItemLightingLightSound', (data) => {})`
 
 This hook fires after the lighting light sound.
@@ -105,7 +105,7 @@ This hook fires after the lighting light sound.
 
 This hooks fires after the lighting extinguish gets applied.
 
-### **After Lighting Extinguish Sound**
+### **After Lighting Extinguish Sound** _currently not implemented_
 `Hooks.on('oifPostItemLightingExtinguishSound', (data) => {})`
 
 This hook fires after the lighting extinguish sound.

@@ -1,5 +1,12 @@
 # Automated Objects, Interactions and Effects Wiki
 
+
+## ⚠️ **WIKI IS W.I.P** ⚠️
+
+### You may find incomplete information here
+
+---
+
 **If you are with problems or something is not working as it should, make sure:**
 - Tags are written exactly like the master tags (they are case sensitive and spaces are not ignored)
 - The feature that you want to use is enabled
